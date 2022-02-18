@@ -1,0 +1,39 @@
+urxvt*font: xft:Cozette:size=9
+urxvt*foreground: #cccccc
+urxvt*scrollBar: false
+urxvt*background: #000000
+
+URxvt.transparent:    true
+URxvt.tintColor:      white
+URxvt.shading:        20
+URxvt.internalBorder: 20
+URxvt.blurRadius: 10
+URxvt.letterSpace: -1
+
+URxvt*color0:      #3c4c55
+URxvt*color1:      #df8c8c
+URxvt*color2:      #a8ce93
+URxvt*color3:      #dada93
+URxvt*color4:      #416691
+URxvt*color5:      #9a93e1
+URxvt*color6:      #7fc1ca
+URxvt*color7:      #b6c5cf
+URxvt*color8:      #899ba6
+URxvt*color9:      #f2c38f
+URxvt*color10:     #a8ce93
+URxvt*color11:     #dada93
+URxvt*color12:     #517bad
+URxvt*color13:     #d18ec2
+URxvt*color14:     #7fc1ca
+URxvt*color15:     #e6eef3
+
+URxvt*scrollTtyOutput:      false
+URxvt*scrollWithBuffer:     true
+URxvt*scrollTtyKeypress:    true
+
+URxvt.iso14755:    false
+URxvt.iso14755_52: false
+URxvt.keysym.C-M-c: builtin-string:
+URxvt.keysym.C-M-v: builtin-string:
+URxvt.keysym.C-S-0x43: eval:selection_to_clipboard
+URxvt.keysym.C-S-0x56: eval:paste_clipboard
