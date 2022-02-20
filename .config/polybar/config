@@ -39,7 +39,7 @@ module-margin = ${bar/top.module-margin}
 font-0 = ${bar/top.font-0}
 
 modules-left = i3
-modules-right = cpu memory
+modules-right = fs temp cpu memory
 
 [module/backlight]
 type = internal/xbacklight
@@ -88,9 +88,6 @@ index-sort = true
 enable-click = true
 enable-scroll = false
 
-; Available tags:
-;   <label-state> (default) - gets replaced with <label-(focused|unfocused|visible|urgent)>
-;   <label-mode> (default)
 format = <label-state> <label-mode>
 
 label-mode = %mode%
@@ -121,6 +118,17 @@ interval = 0.5
 format = <label>
 label = %{F#999}cpu %{F#fff}%percentage%%
 
+[module/temp]
+type = internal/temperature
+interval = 5
+
+# $ for i in /sys/class/hwmon/hwmon*/temp*_input; do echo "$(<$(dirname $i)/name): $(cat ${i%_*}_label 2>/dev/null || echo $(basename ${i%_*})) $(readlink -f $i)"; done
+hwmon-path = /sys/devices/platform/coretemp.0/hwmon/hwmon2/temp1_input
+
+warn-temperature = 40
+label = %{F#999}temp %{F#fff}%temperature-c%
+label-warn = ${module/temp.label}
+
 [module/date]
 type = internal/date
 date = %%{F#999}%Y-%m-%d%%{F-}  %%{F#fff}%H:%M%%{F-}
@@ -130,6 +138,13 @@ date-alt = %%{F#999}%Y-%m-%d%%{F-}  %%{F#fff}%H:%M:%S%{F-}
 type = internal/memory
 format = <label>
 label = %{F#999}mem %{F#fff}%gb_used%
+
+[module/fs]
+type = internal/fs
+
+mount-0 = /
+interval = 20
+label-mounted = %{F#999}disk %{F#fff}%free%
 
 [module/pulseaudio]
 type = internal/pulseaudio

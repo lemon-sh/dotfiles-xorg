@@ -21,6 +21,9 @@ exec --no-startup-id flameshot
 # volctl
 exec --no-startup-id volctl
 
+# spotify
+exec --no-startup-id spotify-listener
+
 # picom compositor (enable if needed)
 #exec --no-startup-id exec picom --config ~/.config/picom.conf
 
