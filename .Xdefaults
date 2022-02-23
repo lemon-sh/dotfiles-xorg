@@ -7,7 +7,7 @@ URxvt.transparent:    true
 URxvt.tintColor:      white
 URxvt.shading:        20
 URxvt.internalBorder: 20
-URxvt.blurRadius: 10
+#URxvt.blurRadius: 10
 URxvt.letterSpace: -1
 
 URxvt*color0:      #3c4c55
