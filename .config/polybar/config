@@ -22,6 +22,7 @@ modules-right = pulseaudio backlight battery date
 
 [bar/bottom]
 monitor = ${env:MONITOR:}
+enable-ipc = true
 
 bottom = true
 width = 100%
@@ -40,6 +41,35 @@ font-0 = ${bar/top.font-0}
 
 modules-left = i3
 modules-right = fs temp cpu memory
+modules-center = spotify previous playpause next
+
+[module/previous]
+type = custom/ipc
+format-font = 1
+hook-0 = echo ""
+hook-1 = echo "%{F#999}"
+click-left = "spotifyctl -q previous"
+
+[module/next]
+type = custom/ipc
+format-font = 1
+hook-0 = echo ""
+hook-1 = echo "%{F#999}"
+click-left = "spotifyctl -q next"
+
+[module/playpause]
+type = custom/ipc
+format-font = 1
+hook-0 = echo ""
+hook-1 = echo ""
+hook-2 = echo ""
+click-left = "spotifyctl -q playpause"
+
+[module/spotify]
+#format-foreground
+type = custom/ipc
+hook-0 = echo ""
+hook-1 = spotifyctl -q status --format '%{F#999}%artist%  %{F-}%title%'
 
 [module/backlight]
 type = internal/xbacklight
