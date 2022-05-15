@@ -1,46 +1,32 @@
+[settings]
+pseudo-transparency = true
+
 [bar/top]
 monitor = ${env:MONITOR:}
 
 tray-background = ${bar/top.background}
 tray-position = ${env:TRAY_POS:}
-width = 100%
-height = 34
-
-background = #ff0a0a0a
+height = 30
+background = #aa000000
 foreground = #ffeeeeee
 
-line-color = ${bar/bottom.background}
-line-size = 16
+line-size = 2
 
 padding-right = 5
 module-margin = 2
 
 font-0 = Cozette:size=9;-1
 
-modules-left = powermenu
-modules-right = pulseaudio backlight battery date
+modules-left = i3
+modules-right = fs temp cpu memory pulseaudio backlight battery date
 modules-center = title
 
-[bar/bottom]
-monitor = ${env:MONITOR:}
+# !! experimental
 
-bottom = true
-width = 100%
-height = 30
-
-background = ${bar/top.background}
-foreground = ${bar/top.foreground}
-
-line-color = ${bar/top.background}
-line-size = 2
-
-padding-right = ${bar/top.padding-right}
-module-margin = ${bar/top.module-margin}
-
-font-0 = ${bar/top.font-0}
-
-modules-left = i3
-modules-right = fs temp cpu memory
+#radius = 5.0
+#width = 80%
+#border-left-size = 20%
+#border-top-size = 1%
 
 [module/title]
 type = internal/xwindow
@@ -102,14 +88,14 @@ label-visible-padding = 2
 
 label-urgent = %index%
 label-urgent-foreground = #000000
-label-urgent-background = #bd2c40
+label-urgent-background = #eb344d
 label-urgent-padding = 2
 
 [module/cpu]
 type = internal/cpu
 interval = 0.5
 format = <label>
-label = %{F#999}cpu %{F#fff}%percentage%%
+label = %{F#ffd866} %{F#fff}%percentage%%
 
 [module/temp]
 type = internal/temperature
@@ -119,30 +105,30 @@ interval = 5
 hwmon-path = /sys/devices/platform/coretemp.0/hwmon/hwmon2/temp1_input
 
 warn-temperature = 40
-label = %{F#999}temp %{F#fff}%temperature-c%
+label = %{F#ff6188} %{F#fff}%temperature-c%
 label-warn = ${module/temp.label}
 
 [module/date]
 type = internal/date
-date = %%{F#999}%Y-%m-%d%%{F-}  %%{F#fff}%H:%M%%{F-}
-date-alt = %%{F#999}%Y-%m-%d%%{F-}  %%{F#fff}%H:%M:%S%{F-}
+date = %%{F#78dce8} %%{F#999}%Y-%m-%d%%{F-} %%{F#fff}%H:%M%%{F-}
+date-alt = %%{F#78dce8} %%{F#999}%Y-%m-%d%%{F-} %%{F#fff}%H:%M:%S%{F-}
 
 [module/memory]
 type = internal/memory
 format = <label>
-label = %{F#999}mem %{F#fff}%gb_used%
+label = %{F#fc9867} %{F#fff}%gb_used%
 
 [module/fs]
 type = internal/fs
 
 mount-0 = /
 interval = 20
-label-mounted = %{F#999}disk %{F#fff}%free%
+label-mounted = %{F#a9dc76} %{F#fff}%free%
 
 [module/pulseaudio]
 type = internal/pulseaudio
 
-format-volume = <ramp-volume> <label-volume>
+format-volume = %{F#ab9df2}<ramp-volume> %{F#fff}<label-volume>
 label-muted = ﱝ muted
 label-muted-foreground = #666
 
@@ -151,22 +137,6 @@ ramp-volume-1 = 奔
 ramp-volume-2 = 墳
 
 click-right = pavucontrol
-
-[module/powermenu]
-type = custom/menu
-
-label-open = "  "
-label-close = " ✕ "
-
-menu-0-0 = "exit "
-menu-0-0-foreground = #fba922
-menu-0-0-exec = i3-msg exit
-menu-0-1 = "reboot "
-menu-0-1-foreground = #fba922
-menu-0-1-exec = doas reboot
-menu-0-2 = poweroff
-menu-0-2-foreground = #fba922
-menu-0-2-exec = doas poweroff
 
 ; vim:ft=dosini
 

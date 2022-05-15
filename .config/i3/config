@@ -7,7 +7,7 @@ exec --no-startup-id setxkbmap pl
 exec --no-startup-id feh --bg-fill ~/wallpaper.png
 
 # urxvt daemon
-exec --no-startup-id urxvtd -q
+#exec --no-startup-id urxvtd -q
 
 # ._.
 #exec --no-startup-id qbittorrent
@@ -22,10 +22,10 @@ exec --no-startup-id ~/.config/polybar/run.sh
 exec --no-startup-id flameshot
 
 # picom compositor (enable if needed)
-#exec --no-startup-id exec picom --config ~/.config/picom.conf
+exec --no-startup-id exec picom --config ~/.config/picom.conf
 
 # NetworkManager (enable if needed)
-#exec --no-startup-id nm-applet
+exec --no-startup-id nm-applet
 
 # audio hotkeys
 bindsym XF86AudioRaiseVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ +10%
@@ -40,11 +40,14 @@ bindsym XF86AudioPause exec playerctl play-pause
 bindsym XF86AudioNext exec playerctl next
 bindsym XF86AudioPrev exec playerctl previous
 
+bindsym Print exec flameshot gui
+
 # drag floating windows
 floating_modifier $mod
 
 # start a terminal
-bindsym $mod+Return exec urxvtc 
+#bindsym $mod+Return exec urxvtc 
+bindsym $mod+Return exec alacritty 
 
 # kill focused window
 bindsym $mod+q kill
