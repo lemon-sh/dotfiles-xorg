@@ -21,13 +21,6 @@ modules-left = i3
 modules-right = fs temp cpu memory pulseaudio backlight battery date
 modules-center = title
 
-# !! experimental
-
-#radius = 5.0
-#width = 80%
-#border-left-size = 20%
-#border-top-size = 1%
-
 [module/title]
 type = internal/xwindow
 format-foreground = #999

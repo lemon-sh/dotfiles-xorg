@@ -3,7 +3,7 @@ configuration{
     lines: 10;
     font: "Cozette 9";
     show-icons: true;
-    terminal: "urxvtc";
+    terminal: "alacritty";
     drun-display-format: "{icon} {name}";
     display-drun: " > ";
     location: 0;

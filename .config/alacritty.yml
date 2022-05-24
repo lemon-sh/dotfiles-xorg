@@ -30,11 +30,9 @@ colors:
   indexed_colors: []
 
 font:
-  size: 12
+  size: 9
   normal:
-    family: JetBrainsMono Nerd Font
-  offset:
-    x: -1
+    family: Cozette
 
 window:
   padding:
