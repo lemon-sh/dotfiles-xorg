@@ -1,4 +1,4 @@
-configuration{
+configuration {
     modi: "drun";
     lines: 10;
     font: "Cozette 9";

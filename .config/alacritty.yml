@@ -30,13 +30,14 @@ colors:
   indexed_colors: []
 
 font:
-  size: 9
+  size: 11
   normal:
-    family: Cozette
+    family: Victor Mono Nerd Font
+    style: SemiBold
 
 window:
   padding:
     x: 25
     y: 25
-  opacity: 0.9
+  opacity: 0.85
 

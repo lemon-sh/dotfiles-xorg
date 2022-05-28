@@ -18,12 +18,17 @@ module-margin = 2
 font-0 = Cozette:size=9;-1
 
 modules-left = i3
-modules-right = fs temp cpu memory pulseaudio backlight battery date
+modules-right = network fs temp cpu memory pulseaudio backlight battery date
 modules-center = title
 
 [module/title]
 type = internal/xwindow
 format-foreground = #999
+
+[module/network]
+type = internal/network
+interface = enp0s31f6
+label-connected = %{F#67d2d6}↑%{F#fff} %upspeed% %{F#67d685}↓%{F#fff} %downspeed%
 
 [module/backlight]
 type = internal/xbacklight
