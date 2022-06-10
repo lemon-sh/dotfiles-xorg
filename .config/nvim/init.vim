@@ -8,6 +8,7 @@ set number
 set expandtab
 set relativenumber
 set autoindent
+set guicursor=
 
 " plugins
 call plug#begin()
