@@ -3,7 +3,7 @@ colors:
   # Default colors
   primary:
     background: '0x000000'
-    foreground: '0xfff1f3'
+    foreground: '0xe6dadc'
 
   # Normal colors
   normal:
@@ -14,7 +14,7 @@ colors:
     blue:    '0xf38d70'
     magenta: '0xa8a9eb'
     cyan:    '0x85dacc'
-    white:   '0xfff1f3'
+    white:   '0xe6dadc'
 
   # Bright colors
   bright:
@@ -25,22 +25,21 @@ colors:
     blue:    '0xf38d70'
     magenta: '0xa8a9eb'
     cyan:    '0x85dacc'
-    white:   '0xfff1f3'
+    white:   '0xe6dadc'
 
   indexed_colors: []
 
 font:
-  size: 9
+  size: 10
   normal:
-    family: Cozette
-
-cursor:
-  style:
-    shape: Beam
+    family: Terminus
+  offset:
+    #x: -1
+    y: 1
 
 window:
-  padding:
-    x: 25
-    y: 25
+  #  padding:
+  #    x: 25
+  #    y: 25
   opacity: 0.85
 
