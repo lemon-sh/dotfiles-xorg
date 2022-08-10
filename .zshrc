@@ -1,16 +1,14 @@
-bindkey "^[[7~" beginning-of-line
-bindkey "^[[8~" end-of-line
-bindkey "^[^[[D" backward-word
-bindkey "^[^[[C" forward-word
-
-export PATH="$HOME/.cargo/bin:$HOME/.local/bin:$PATH"
-
-fortune | lolcat
 if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
   source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
 fi
 
 source "/home/lemon/antigen.zsh"
 antigen init ~/.antigenrc
+alias ssh='TERM=xterm-256color ssh'
 
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
+
+alias l="exa --icons -glhb"
+alias ls="l"
+alias lse="l -aa"
+alias lst="l -aTL"

@@ -8,14 +8,12 @@ set number
 set expandtab
 set relativenumber
 set autoindent
-set guicursor=
 
 " plugins
 call plug#begin()
 Plug 'sainnhe/sonokai'
 Plug 'preservim/nerdtree'
 Plug 'vim-airline/vim-airline'
-Plug 'nvim-treesitter/nvim-treesitter', {'do': ':TSUpdate'}
 Plug 'tribela/vim-transparent'
 call plug#end()
 
@@ -49,14 +47,3 @@ let g:NERDTreeMinimalUI = 1
 let g:NERDTreeQuitOnOpen = 1
 let g:NERDTreeDirArrowExpandable = '>'
 let g:NERDTreeDirArrowCollapsible = '<'
-
-" Treesitter
-lua << EOF
-require'nvim-treesitter.configs'.setup {
-  ensure_installed = { "c", "toml" },
-  highlight = {
-    enable = true,
-  }
-}
-EOF
-

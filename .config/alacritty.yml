@@ -30,16 +30,16 @@ colors:
   indexed_colors: []
 
 font:
-  size: 10
+  size: 12
   normal:
-    family: Terminus
+    family: BlexMono Nerd Font
   offset:
-    #x: -1
     y: 1
+    x: -1
 
 window:
-  #  padding:
-  #    x: 25
-  #    y: 25
+  padding:
+      x: 10
+      y: 10
   opacity: 0.85
 

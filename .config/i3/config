@@ -7,7 +7,7 @@ exec --no-startup-id setxkbmap pl
 exec --no-startup-id feh --bg-fill ~/wallpaper
 
 # ._.
-#exec --no-startup-id qbittorrent
+exec --no-startup-id qbittorrent
 
 # dunst
 exec --no-startup-id dunst
@@ -37,7 +37,8 @@ exec --no-startup-id nm-applet
 #bindsym XF86AudioNext exec playerctl next
 #bindsym XF86AudioPrev exec playerctl previous
 
-bindsym Print exec "rm /tmp/ss.png;flameshot gui -p /tmp/ss.png"
+#bindsym Print exec "rm /tmp/ss.png;flameshot gui -p /tmp/ss.png"
+bindsym Print exec "flameshot gui"
 
 # drag floating windows
 floating_modifier $mod

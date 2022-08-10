@@ -75,19 +75,19 @@ label-focused = %index%
 label-focused-foreground = #ffffff
 label-focused-background = #bb000000
 label-focused-underline = #fba922
-label-focused-padding = 2
+label-focused-padding = 1
 
 label-unfocused = %index%
-label-unfocused-padding = 2
+label-unfocused-padding = 1
 
 label-visible = %index%
 label-visible-underline = #555555
-label-visible-padding = 2
+label-visible-padding = 1
 
 label-urgent = %index%
 label-urgent-foreground = #000000
 label-urgent-background = #eb344d
-label-urgent-padding = 2
+label-urgent-padding = 1
 
 [module/cpu]
 type = internal/cpu
