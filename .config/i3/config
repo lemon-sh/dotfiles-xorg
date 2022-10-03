@@ -7,7 +7,7 @@ exec --no-startup-id setxkbmap pl
 exec --no-startup-id feh --bg-fill ~/wallpaper
 
 # ._.
-exec --no-startup-id qbittorrent
+#exec --no-startup-id qbittorrent
 
 # dunst
 exec --no-startup-id dunst
@@ -17,9 +17,6 @@ exec --no-startup-id ~/.config/polybar/run.sh
 
 # flameshot
 exec --no-startup-id flameshot
-
-# picom compositor (enable if needed)
-exec --no-startup-id exec picom --config ~/.config/picom.conf
 
 # NetworkManager (enable if needed)
 exec --no-startup-id nm-applet
@@ -45,7 +42,7 @@ floating_modifier $mod
 
 # start a terminal
 #bindsym $mod+Return exec urxvtc 
-bindsym $mod+Return exec alacritty 
+bindsym $mod+Return exec kitty
 
 # kill focused window
 bindsym $mod+q kill

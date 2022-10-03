@@ -32,14 +32,11 @@ colors:
 font:
   size: 12
   normal:
-    family: BlexMono Nerd Font
-  offset:
-    y: 1
-    x: -1
+    family: Terminus
 
 window:
   padding:
-      x: 10
-      y: 10
+      x: 20
+      y: 20
   opacity: 0.85
 
