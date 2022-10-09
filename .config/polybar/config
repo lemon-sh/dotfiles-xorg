@@ -24,6 +24,7 @@ modules-center = title
 [module/title]
 type = internal/xwindow
 format-foreground = #999
+label-maxlen = 150
 
 [module/network]
 type = internal/network
@@ -33,7 +34,7 @@ label-connected = %{F#67d2d6}↑%{F#fff} %upspeed% %{F#67d685}↓%{F#fff} %downs
 [module/backlight]
 type = internal/xbacklight
 format = <label>
-label = 🔮 %percentage%%
+label = %{F#78dce8}🔮 %{F#fff}%percentage%%
 
 [module/battery]
 type = internal/battery
@@ -43,11 +44,15 @@ format-discharging = <ramp-capacity> <label-discharging>
 format-full = <ramp-capacity> <label-full>
 
 ramp-capacity-0 = 
-ramp-capacity-0-foreground = #f53c3c
+ramp-capacity-0-foreground = #ff004e
 ramp-capacity-1 = 
+ramp-capacity-1-foreground = #f09700
 ramp-capacity-2 = 
+ramp-capacity-2-foreground = #b4da00
 ramp-capacity-3 = 
+ramp-capacity-3-foreground = #96ed3e
 ramp-capacity-4 = 
+ramp-capacity-4-foreground = #6bff6b
 
 animation-charging-0 = 
 animation-charging-1 = 
