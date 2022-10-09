@@ -17,9 +17,8 @@ module-margin = 2
 
 font-0 = Cozette:size=9;-1
 
-modules-left = i3
+modules-left = i3 title
 modules-right = network fs temp cpu memory pulseaudio backlight battery date
-modules-center = title
 
 [module/title]
 type = internal/xwindow
@@ -44,14 +43,15 @@ format-discharging = <ramp-capacity> <label-discharging>
 format-full = <ramp-capacity> <label-full>
 
 ramp-capacity-0 = 
-ramp-capacity-0-foreground = #ff004e
 ramp-capacity-1 = 
-ramp-capacity-1-foreground = #f09700
 ramp-capacity-2 = 
-ramp-capacity-2-foreground = #b4da00
 ramp-capacity-3 = 
-ramp-capacity-3-foreground = #96ed3e
 ramp-capacity-4 = 
+
+ramp-capacity-0-foreground = #ff004e
+ramp-capacity-1-foreground = #f09700
+ramp-capacity-2-foreground = #b4da00
+ramp-capacity-3-foreground = #96ed3e
 ramp-capacity-4-foreground = #6bff6b
 
 animation-charging-0 = 
@@ -60,6 +60,12 @@ animation-charging-2 = 
 animation-charging-3 = 
 animation-charging-4 = 
 animation-charging-framerate = 750
+
+animation-charging-0-foreground = #f09700
+animation-charging-1-foreground = #f09700
+animation-charging-2-foreground = #b4da00
+animation-charging-3-foreground = #96ed3e
+animation-charging-4-foreground = #6bff6b
 
 [module/i3]
 type = internal/i3
