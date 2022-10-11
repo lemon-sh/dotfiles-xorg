@@ -142,7 +142,7 @@ bindsym $mod+r mode "resize"
 #################################################################
 
 # set window style border and name
-for_window [class="^.*"] border pixel 0
+for_window [class="^.*"] border pixel 2
 
 # bind light up and down screen control
 # bindsym $mod+o exec sh ~/.config/i3/backlight.sh -inc 20
@@ -166,7 +166,7 @@ set $base0B #b8bb26
 set $base0D #83a598
 set $base0E #d3869b
 # main color
-set $base0F #88c0d0
+set $base0F #fd6883
 
 # gaps and borders colors
 # Property Name          Border  BG      Text    Indicator Child
