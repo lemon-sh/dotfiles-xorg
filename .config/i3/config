@@ -21,6 +21,9 @@ exec --no-startup-id flameshot
 # NetworkManager (enable if needed)
 exec --no-startup-id nm-applet
 
+# Proper borders
+exec --no-startup-id ~/lemonDots/xborder/xborders --border-radius 10 --border-width 2 --border-rgba '#fd6883ff'
+
 # audio hotkeys
 #bindsym XF86AudioRaiseVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ +10%
 #bindsym XF86AudioLowerVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ -10%
@@ -49,6 +52,9 @@ bindsym $mod+q kill
 
 # rofi
 bindsym $mod+d exec --no-startup-id rofi -show drun
+
+# toggle picom
+bindsym $mod+Shift+p exec --no-startup-id ~/.config/picom_toggle.sh
 
 #################################################################
 # default bindings on focus and windows
@@ -142,7 +148,7 @@ bindsym $mod+r mode "resize"
 #################################################################
 
 # set window style border and name
-for_window [class="^.*"] border pixel 2
+for_window [class="^.*"] border pixel 0
 
 # bind light up and down screen control
 # bindsym $mod+o exec sh ~/.config/i3/backlight.sh -inc 20
@@ -170,9 +176,11 @@ set $base0F #fd6883
 
 # gaps and borders colors
 # Property Name          Border  BG      Text    Indicator Child
-client.focused           $base0F $base0D $base00 $base0F   $base0F
+
+#client.focused           $base0F $base0D $base00 $base0F   $base0F
+#client.unfocused         $base01 $base00 $base05 $base01   $base01
+
 #client.focused_inactive $base01 $base01 $base05 $base03   $base0F
-client.unfocused         $base01 $base00 $base05 $base01   $base01
 #client.urgent           $base08 $base08 $base00 $base08   $base0F
 #client.placeholder      $base00 $base00 $base05 $base00   $base0F
 #client.background       $base0F
