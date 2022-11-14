@@ -41,8 +41,8 @@ bindsym Print exec "flameshot gui"
 floating_modifier $mod
 
 # start a terminal
-#bindsym $mod+Return exec urxvtc 
 bindsym $mod+Return exec kitty
+#bindsym $mod+Return exec alacritty
 
 # kill focused window
 bindsym $mod+q kill
