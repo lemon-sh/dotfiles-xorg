@@ -18,12 +18,7 @@ module-margin = 2
 font-0 = Cozette:size=9;-1
 
 modules-left = i3 title
-modules-right = nnn network fs temp cpu memory pulseaudio backlight battery date
-
-[module/nnn]
-type = custom/script
-exec = ~/lemonDots/scripts/nnn
-interval = 5
+modules-right = network fs temp cpu memory pulseaudio backlight battery date
 
 [module/title]
 type = internal/xwindow

@@ -1,2 +1,0 @@
-#!/bin/bash
-echo "%{F#34ebb1} %{F#999}NNN: %{F#fff}$(bc <<< "scale=4;($(date +%s)-1667257200)/25920")%"
