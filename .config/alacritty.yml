@@ -34,11 +34,11 @@ font:
   normal:
     family: Cozette
   offset:
-    y: 1
+    y: 2
 
 window:
   padding:
       x: 20
       y: 20
-  opacity: 0.8
+  opacity: 0.75
 

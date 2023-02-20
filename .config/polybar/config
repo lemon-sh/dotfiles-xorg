@@ -85,7 +85,7 @@ label-mode-background = #e60053
 label-focused = %index%
 label-focused-foreground = #ffffff
 label-focused-background = #bb000000
-label-focused-underline = #fba922
+label-focused-underline = #fd6883
 label-focused-padding = 1
 
 label-unfocused = %index%
@@ -111,7 +111,7 @@ type = internal/temperature
 interval = 5
 
 # for i in /sys/class/hwmon/hwmon*/temp*_input; do echo "$(<$(dirname $i)/name): $(cat ${i%_*}_label 2>/dev/null || echo $(basename ${i%_*})) $(readlink -f $i)"; done
-hwmon-path = /sys/devices/pci0000:00/0000:00:18.3/hwmon/hwmon0/temp1_input
+hwmon-path = /sys/devices/pci0000:00/0000:00:18.3/hwmon/hwmon2/temp1_input
 
 warn-temperature = 40
 label = %{F#ff6188} %{F#fff}%temperature-c%

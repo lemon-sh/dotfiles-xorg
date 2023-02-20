@@ -41,8 +41,7 @@ bindsym Print exec "flameshot gui"
 floating_modifier $mod
 
 # start a terminal
-bindsym $mod+Return exec kitty
-#bindsym $mod+Return exec alacritty
+bindsym $mod+Return exec alacritty
 
 # kill focused window
 bindsym $mod+q kill
@@ -142,7 +141,7 @@ bindsym $mod+r mode "resize"
 #################################################################
 
 # set window style border and name
-for_window [class="^.*"] border pixel 2
+for_window [class="^.*"] border pixel 1
 
 # bind light up and down screen control
 # bindsym $mod+o exec sh ~/.config/i3/backlight.sh -inc 20
