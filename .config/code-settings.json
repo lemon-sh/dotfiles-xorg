@@ -1,0 +1,17 @@
+{
+    "workbench.colorTheme": "Monokai Pro (Filter Ristretto)",
+    "workbench.iconTheme": "Monokai Pro (Filter Ristretto) Icons",
+    "editor.fontFamily": "IosevkaLyteTerm",
+    "editor.fontSize": 17,
+    "editor.lineHeight": 1.5,
+    "workbench.colorCustomizations": {
+        "editor.background": "#161316",
+        "editorGutter.background": "#161316",
+        "terminal.background": "#161316",
+        "panel.background": "#161316",
+        "editorInlayHint.background": "#0000",
+        "editorInlayHint.foreground": "#473d47"
+    },
+    "cmake.configureOnOpen": true,
+    "extensions.ignoreRecommendations": true
+}
