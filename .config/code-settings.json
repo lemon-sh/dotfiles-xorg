@@ -1,9 +1,13 @@
 {
     "workbench.colorTheme": "Monokai Pro (Filter Ristretto)",
     "workbench.iconTheme": "Monokai Pro (Filter Ristretto) Icons",
-    "editor.fontFamily": "IosevkaLyteTerm",
-    "editor.fontSize": 17,
+    "editor.fontFamily": "DMCA Sans Serif",
+    "editor.fontSize": 15,
+    "files.enableTrash": false,
     "editor.lineHeight": 1.5,
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 3000,
+    "editor.wordWrap": "on",
     "workbench.colorCustomizations": {
         "editor.background": "#161316",
         "editorGutter.background": "#161316",
@@ -12,6 +16,9 @@
         "editorInlayHint.background": "#0000",
         "editorInlayHint.foreground": "#473d47"
     },
-    "cmake.configureOnOpen": true,
-    "extensions.ignoreRecommendations": true
+    "extensions.ignoreRecommendations": true,
+    "git.enableSmartCommit": true,
+    "git.confirmSync": false,
+    "editor.fontLigatures": true,
+    "redhat.telemetry.enabled": false
 }
