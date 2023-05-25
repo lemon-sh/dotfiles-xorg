@@ -1,7 +1,11 @@
 #!/bin/bash
 
+while ! xquery=$(xrandr --query | grep " connected"); do
+    sleep 1
+done
+
 IFS=$'\n'
-for entry in $(xrandr --query | grep " connected"); do
+for entry in $xquery; do
     mon=$(cut -d" " -f1 <<< "$entry")
     status=$(cut -d" " -f3 <<< "$entry")
 
