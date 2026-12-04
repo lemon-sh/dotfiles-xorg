@@ -1,0 +1,14 @@
+# mandatory
+xorg-server xorg-xinit xorg-xrandr
+polkit-gnome
+i3-wm feh flameshot kitty network-manager-applet dunst polybar rofi picom
+zsh zsh-autosuggestions eza helix
+
+# mandatory (AUR)
+zsh-patina-bin zsh-theme-powerlevel10k-git
+
+# fonts (AUR)
+cozette-otb redhat-fonts
+  
+# you're gonna need it anyway
+ripgrep bat htop mandoc fzf less
