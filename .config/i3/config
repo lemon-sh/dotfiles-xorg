@@ -1,25 +1,6 @@
 set $mod Mod4
 
-# keyboard layout
-exec --no-startup-id setxkbmap pl
-
-# wallpaper
-exec --no-startup-id feh --bg-fill ~/wallpaper
-
-# ._.
-#exec --no-startup-id qbittorrent
-
-# dunst
-exec --no-startup-id dunst
-
-# polybar(s)
-exec --no-startup-id ~/.config/polybar/run.sh
-
-# flameshot
-exec --no-startup-id flameshot
-
-# NetworkManager (enable if needed)
-exec --no-startup-id nm-applet
+exec --no-startup-id ~/.config/i3/autostart.sh
 
 # audio hotkeys
 #bindsym XF86AudioRaiseVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ +10%
@@ -41,7 +22,7 @@ bindsym Print exec "flameshot gui"
 floating_modifier $mod
 
 # start a terminal
-bindsym $mod+Return exec kitty
+bindsym $mod+Return exec alacritty
 
 # kill focused window
 bindsym $mod+q kill

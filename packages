@@ -1,14 +1,18 @@
 # mandatory
-xorg-server xorg-xinit xorg-xrandr
-polkit-gnome
-i3-wm feh flameshot kitty network-manager-applet dunst polybar rofi picom
-zsh zsh-autosuggestions eza helix
+ly xorg-server xorg-xinit xorg-xrandr xsel
+polkit-gnome gnome-themes-extra
+i3-wm feh flameshot alacritty network-manager-applet dunst polybar rofi picom
+zsh eza helix
 
 # mandatory (AUR)
-zsh-patina-bin zsh-theme-powerlevel10k-git
+zsh-antidote
+gnome-themes-extra-gtk2 adwaita-qt5-git adwaita-qt6-git
 
 # fonts (AUR)
-cozette-otb redhat-fonts
-  
+cozette-otb
+
 # you're gonna need it anyway
-ripgrep bat htop mandoc fzf less
+pv ripgrep bat htop mandoc fzf less senpai uv strace
+rustup go
+
+# VM guest utils are detected and installed dynamically by install.zsh

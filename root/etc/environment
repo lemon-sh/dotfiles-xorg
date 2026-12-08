@@ -1,2 +1,5 @@
 _JAVA_AWT_WM_NONREPARENTING=1
 WINIT_X11_SCALE_FACTOR=1
+GTK_THEME=Adwaita:dark
+GTK2_RC_FILES=/usr/share/themes/Adwaita-dark/gtk-2.0/gtkrc
+QT_STYLE_OVERRIDE=Adwaita-Dark
